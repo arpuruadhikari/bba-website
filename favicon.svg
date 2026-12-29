@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Beyond Boundaries Architects</title>
+  <rect width="64" height="64" rx="10" fill="#050505"/>
+  <defs>
+    <pattern id="hatch" width="1.5" height="1.5" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+      <rect width="1.5" height="1.5" fill="#656565"/>
+      <path d="M0 0V1.5" stroke="#151515" stroke-width=".5"/>
+    </pattern>
+  </defs>
+  <path fill="url(#hatch)" d="M12 4h10v10H12zM22 14h34v42H22V14zm0 10v22h24V24z" fill-rule="evenodd"/>
+  <path fill="white" fill-rule="evenodd" d="M9 6h10v10H9zM19 16h34v42H9V26h10v22h24V26H19z"/>
+</svg>
